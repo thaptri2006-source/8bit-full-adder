@@ -1,0 +1,342 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "2bf6a95c-ca4a-4ef3-8563-f4db9e97649e")
+	(paper "A4")
+	(lib_symbols)
+	(global_label "Cin"
+		(shape input)
+		(at 48.26 95.25 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "17c8b4a6-e640-47a1-b740-92843e341e1f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 42.251 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Y"
+		(shape input)
+		(at 48.26 110.49 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3872b7cd-2234-4687-b0e2-2f950be52c05")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.1862 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "X"
+		(shape input)
+		(at 48.26 102.87 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7576a6f3-cb28-4359-901e-0a9803bac857")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 44.0653 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "C"
+		(shape output)
+		(at 100.33 110.49 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a27b9042-40b4-45ac-b7bf-843166d42ece")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 104.5852 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S"
+		(shape output)
+		(at 100.33 99.06 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b6110e64-0357-430c-8ed5-cb3ac1317c88")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 104.5247 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(sheet
+		(at 207.01 91.44)
+		(size 45.72 26.67)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "1020a113-112e-4395-b138-c989e9bbb192")
+		(property "Sheetname" "Testbench"
+			(at 207.01 90.7284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Testbench.kicad_sch"
+			(at 207.01 118.6946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FA 8 bit"
+				(path "/2bf6a95c-ca4a-4ef3-8563-f4db9e97649e"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 81.28 157.48)
+		(size 25.4 26.67)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7e29de43-46f9-48d7-ba3a-251483b3f828")
+		(property "Sheetname" "testbench_andgate"
+			(at 81.28 156.7684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "testbench_andgate.kicad_sch"
+			(at 81.28 184.7346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FA 8 bit"
+				(path "/2bf6a95c-ca4a-4ef3-8563-f4db9e97649e"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 35.56 156.21)
+		(size 24.13 27.94)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e0bf5504-4abf-491d-9d24-b99593df6f34")
+		(property "Sheetname" "board_interface"
+			(at 35.56 155.4984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "board_interface.kicad_sch"
+			(at 35.56 184.7346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "FA 8 bit"
+				(path "/2bf6a95c-ca4a-4ef3-8563-f4db9e97649e"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 48.26 86.36)
+		(size 52.07 38.1)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e6a83e8f-d959-4231-8cd4-876f4701b83b")
+		(property "Sheetname" "fa1"
+			(at 48.26 85.6484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "fa1.kicad_sch"
+			(at 48.26 125.0446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "C" output
+			(at 100.33 110.49 0)
+			(uuid "6536558d-182e-4ca8-9ebf-75c791b707bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Cin" input
+			(at 48.26 95.25 180)
+			(uuid "a4a89f55-db31-4c76-b7d4-5a217adc999c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "S" output
+			(at 100.33 99.06 0)
+			(uuid "b8597e82-95ae-4dc7-91d3-c1fea68ef37b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "X" input
+			(at 48.26 102.87 180)
+			(uuid "94f4018e-1113-4f65-85aa-951425df774f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Y" input
+			(at 48.26 110.49 180)
+			(uuid "cd2db76e-1467-4d18-a026-e72089cbdee1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "FA 8 bit"
+				(path "/2bf6a95c-ca4a-4ef3-8563-f4db9e97649e"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
