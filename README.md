@@ -148,7 +148,7 @@ docs/project_overview.md
 
 ## 👨‍💻 Author
 
-* Hoang Cao Tri
+* Hoang Cao Tri — Team Project
 * University of Science, VNU-HCM  
 
 ---
